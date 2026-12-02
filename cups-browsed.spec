@@ -6,7 +6,7 @@ Name:		cups-browsed
 Version:	2.1.0
 %if "%{beta}" == ""
 %if "%{scmrev}" == ""
-Release:	1
+Release:	2
 Source0:	https://github.com/OpenPrinting/cups-browsed/releases/download/%{version}/cups-browsed-%{version}.tar.xz
 %else
 Release:	0.%{scmrev}1
@@ -22,7 +22,7 @@ Source0:	%{name}-%{scmrev}.tar.xz
 %endif
 %endif
 Summary:	Helper that browses the network for remote CUPS and IPP printers
-URL:		https://www.linuxfoundation.org/collaborate/workgroups/openprinting/cups-browsed
+URL:		https://github.com/OpenPrinting/cups-browsed
 Group:		System/Printing
 BuildRequires:	pkgconfig(com_err)
 BuildRequires:	pkgconfig(dbus-1)
