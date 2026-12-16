@@ -44,6 +44,11 @@ BuildRequires:	font(dejavusans)
 BuildRequires:	ghostscript-devel >= 9.14
 BuildRequires:	cups-devel
 BuildRequires:	gettext-devel
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	python-cups
 # pdftops needs to be found
 BuildRequires:	poppler
